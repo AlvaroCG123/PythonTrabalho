@@ -1,0 +1,10 @@
+{
+  "categorias": [
+    { "id": "1", "nome": "Processador" },
+    { "id": "2", "nome": "Placa de Vídeo" }
+  ],
+  "pecas": [
+    { "id": "1", "nome": "Ryzen 5 5600GT", "preco": 850.0, "categoriaId": "1" },
+    { "id": "2", "nome": "Radeon RX 7600", "preco": 1700.0, "categoriaId": "2" }
+  ]
+}
